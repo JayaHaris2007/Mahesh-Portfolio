@@ -431,11 +431,24 @@ h4,
     margin: 0;
 }
 
-/* Skills */
-.skills-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+/* Projects */
+.projects-grid {
+    display: flex;
+    justify-content: center;
     gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    position: relative;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    border: 1px solid rgba(0, 0, 0, 0.03);
+    flex: 0 1 400px;
+    /* Base width 400px, can shrink */
 }
 
 .skill-card {
