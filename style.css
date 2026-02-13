@@ -624,6 +624,28 @@ h4,
     font-size: 1rem;
 }
 
+
+
+/* Hero Social Links */
+.hero-social-links {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+}
+
+.hero-social-links a {
+    color: var(--text-secondary);
+    font-size: 1.8rem;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+}
+
+.hero-social-links a:hover {
+    color: var(--accent-primary);
+    transform: translateY(-3px);
+}
+
 /* Footer */
 footer {
     text-align: center;
@@ -632,6 +654,29 @@ footer {
     font-size: 0.9rem;
     background: #f8f9fa;
     border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.social-links a {
+    color: var(--text-primary);
+    text-decoration: none;
+    font-weight: 500;
+    transition: var(--transition);
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-links a:hover {
+    color: var(--accent-primary);
+    transform: translateY(-2px);
 }
 
 /* Responsive */

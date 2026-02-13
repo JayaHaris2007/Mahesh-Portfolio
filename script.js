@@ -49,11 +49,12 @@ document.addEventListener("DOMContentLoaded", () => {
         // Hero Animations
         const heroTl = gsap.timeline({ defaults: { ease: "power4.out" } });
 
-        heroTl.from(".greeting", { y: 20, opacity: 0, duration: 0.8, delay: 0.5 })
-            .from(".name", { y: 50, opacity: 0, duration: 1 }, "-=0.6")
-            .from(".tagline", { y: 30, opacity: 0, duration: 0.8 }, "-=0.6")
-            .from(".cta-group a", { y: 20, opacity: 0, stagger: 0.2, duration: 0.8 }, "-=0.6")
-            .from(".hero-visual", { x: 50, opacity: 0, duration: 1 }, "-=0.8");
+        heroTl.fromTo(".greeting", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, delay: 0.5 })
+            .fromTo(".name", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 1 }, "-=0.6")
+            .fromTo(".tagline", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8 }, "-=0.6")
+            .fromTo(".cta-group a", { y: 20, opacity: 0 }, { y: 0, opacity: 1, stagger: 0.2, duration: 0.8 }, "-=0.6")
+            .fromTo(".hero-social-links a", { y: 20, opacity: 0 }, { y: 0, opacity: 1, stagger: 0.2, duration: 0.8 }, "-=0.6")
+            .fromTo(".hero-visual", { x: 50, opacity: 0 }, { x: 0, opacity: 1, duration: 1 }, "-=0.8");
 
         // Scroll Reveal for Sections
         const sections = document.querySelectorAll(".section");
